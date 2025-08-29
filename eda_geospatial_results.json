@@ -1,0 +1,72 @@
+{
+  "spatial_summary": {
+    "width_range": [
+      256,
+      256
+    ],
+    "height_range": [
+      256,
+      256
+    ],
+    "common_dtype": "uint8",
+    "band_count_range": [
+      1,
+      1
+    ]
+  },
+  "crs_summary": {
+    "unique_crs_count": 3,
+    "crs_distribution": {
+      "EPSG:32644": 781,
+      "EPSG:32643": 249,
+      "EPSG:32645": 187
+    },
+    "epsg_codes": [
+      32644,
+      32643,
+      32645
+    ]
+  },
+  "resolution_summary": {
+    "res_x_range": [
+      10.0,
+      10.0
+    ],
+    "res_y_range": [
+      10.0,
+      10.0
+    ],
+    "pixel_area_range": [
+      100.0,
+      100.0
+    ]
+  },
+  "spatial_extent": {
+    "easting_range_m": [
+      512800.0,
+      812320.0
+    ],
+    "northing_range_m": [
+      2096640.0,
+      3133440.0
+    ],
+    "total_bounds": {
+      "minx": 512800.0,
+      "miny": 2096640.0,
+      "maxx": 812320.0,
+      "maxy": 3133440.0
+    },
+    "area_range_m2": [
+      6553600.0,
+      6553600.0
+    ]
+  },
+  "label_analysis": {
+    "dimensions": [
+      256,
+      256
+    ],
+    "dtype": "uint16",
+    "avg_unique_values": 1.1776824034334763
+  }
+}

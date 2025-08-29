@@ -1,0 +1,29 @@
+{
+  "file_counts": {
+    "train_labels": 2330,
+    "test_labels": 707,
+    "source_dirs": 1217
+  },
+  "band_patterns": {
+    "B03": 1217,
+    "B02": 1217,
+    "B12": 1217,
+    "B09": 1217,
+    "B01": 1217,
+    "B11": 1217,
+    "B08": 1217,
+    "B04": 1217,
+    "B05": 1217,
+    "B8A": 1217,
+    "B07": 1217,
+    "B06": 1217
+  },
+  "resolution_patterns": {
+    "10m": 14604
+  },
+  "metadata_available": true,
+  "metadata_keys": [
+    "description",
+    "tags"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "temporal_metadata": {
+    "metadata_available": true,
+    "date_fields": []
+  },
+  "temporal_analysis": {
+    "dates_extracted": 0,
+    "note": "No temporal patterns found in filenames"
+  },
+  "quality_summary": {
+    "avg_valid_percentage": 100.0,
+    "avg_outlier_percentage": 0.0,
+    "files_with_errors": 0,
+    "total_files_assessed": 1000
+  },
+  "consistency_summary": {
+    "avg_completeness_percentage": 100.0,
+    "files_missing_bands": 0,
+    "most_common_missing_bands": {}
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "visualizations_created": 10,
+  "sample_details": [
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_53839",
+      "bands_available": [
+        "03",
+        "02",
+        "12",
+        "09",
+        "01",
+        "11",
+        "08",
+        "04",
+        "05",
+        "8A",
+        "07",
+        "06"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_3e434",
+      "bands_available": [
+        "06",
+        "07",
+        "8A",
+        "05",
+        "04",
+        "11",
+        "01",
+        "08",
+        "09",
+        "12",
+        "02",
+        "03"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_f2ba0",
+      "bands_available": [
+        "03",
+        "02",
+        "12",
+        "09",
+        "08",
+        "01",
+        "11",
+        "04",
+        "05",
+        "07",
+        "8A",
+        "06"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_9e707",
+      "bands_available": [
+        "04",
+        "05",
+        "8A",
+        "07",
+        "06",
+        "03",
+        "02",
+        "12",
+        "09",
+        "01",
+        "11",
+        "08"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_4590f",
+      "bands_available": [
+        "04",
+        "05",
+        "07",
+        "8A",
+        "06",
+        "03",
+        "12",
+        "02",
+        "09",
+        "08",
+        "11",
+        "01"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_b07ba",
+      "bands_available": [
+        "08",
+        "01",
+        "11",
+        "09",
+        "02",
+        "12",
+        "03",
+        "06",
+        "07",
+        "8A",
+        "05",
+        "04"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_eac11",
+      "bands_available": [
+        "08",
+        "11",
+        "01",
+        "09",
+        "12",
+        "02",
+        "03",
+        "06",
+        "07",
+        "8A",
+        "05",
+        "04"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_004fa",
+      "bands_available": [
+        "04",
+        "05",
+        "8A",
+        "07",
+        "06",
+        "03",
+        "02",
+        "12",
+        "09",
+        "01",
+        "11",
+        "08"
+      ],
+      "has_labels": false,
+      "has_field_ids": false,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_8b744",
+      "bands_available": [
+        "09",
+        "01",
+        "11",
+        "08",
+        "03",
+        "02",
+        "12",
+        "07",
+        "8A",
+        "06",
+        "04",
+        "05"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    },
+    {
+      "source_dir": "ref_agrifieldnet_competition_v1_source_aa911",
+      "bands_available": [
+        "12",
+        "02",
+        "03",
+        "11",
+        "01",
+        "08",
+        "09",
+        "05",
+        "04",
+        "06",
+        "8A",
+        "07"
+      ],
+      "has_labels": true,
+      "has_field_ids": true,
+      "visualizations_created": true
+    }
+  ]
+}

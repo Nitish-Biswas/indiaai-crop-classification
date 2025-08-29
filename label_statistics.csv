@@ -1,0 +1,1001 @@
+file,total_pixels,unique_crop_types,crop_labels,dominant_crop,nodata_pixels,valid_pixels,coverage_percentage
+ref_agrifieldnet_competition_v1_labels_train_b07ba.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f172f.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d138d.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_35c37.tif,65536,5,"[0, 1, 2, 4, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f040d.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ee694.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_08740.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_892a1.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4b47f.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d2106.tif,65536,4,"[0, 1, 2, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2326f.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f2ed7.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b6dfe.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2ce52.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0a76e.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e139e.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_26aad.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b61d0.tif,65536,3,"[0, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4a39f.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ad4ed.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_175f5.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e7fd9.tif,65536,2,"[0, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9b719.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_66c43.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1f3c0.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6d0aa.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_878be.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_15a87.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1a1a3.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7c915.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2c844.tif,65536,2,"[0, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_496c3.tif,65536,3,"[0, 1, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_319d4.tif,65536,5,"[0, 1, 4, 6, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e0c43.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ffde0.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fba3a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_55e74.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4293d.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c385e.tif,65536,5,"[0, 1, 2, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d15bf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_215e8.tif,65536,5,"[0, 1, 2, 8, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a70b8.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_83a33.tif,65536,5,"[0, 1, 2, 5, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_394e8.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a45bf.tif,65536,3,"[0, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cae52.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_35e18.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_df951.tif,65536,5,"[0, 1, 3, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_32e05.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_298d4.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a4b7d.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9fe11.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_04e04.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7b6f0.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ae676.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a02c6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_740a4.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_65624.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a4023.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f4e9a.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7dbd2.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_13a30.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f6be0.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_67f7d.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_84579.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6cffd.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_86352.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ebcb7.tif,65536,5,"[0, 2, 4, 6, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d5126.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c0e01.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f5584.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d354e.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d2a8e.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e119f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dff79.tif,65536,3,"[0, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_79a1b.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_eac11.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0526c.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ac198.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_eeaa2.tif,65536,2,"[0, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1c1b9.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d1395.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_523f4.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_603ac.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f7dab.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_95acd.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_200d3.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_87e4c.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_aa98f.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_50ebf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_86a15.tif,65536,6,"[0, 1, 2, 3, 4, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d3970.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_35f50.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_61e73.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_44005.tif,65536,4,"[0, 2, 3, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a69a6.tif,65536,2,"[0, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f2982.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_67192.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1225a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4729c.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a87cb.tif,65536,6,"[0, 1, 2, 4, 9, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5bca8.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0593f.tif,65536,2,"[0, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_53e0d.tif,65536,5,"[0, 1, 2, 3, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_436e1.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_591da.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_af396.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_13997.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_58b9d.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a0bfa.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9e707.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e91d6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e8217.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e4ad1.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_38086.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cb0e1.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fd50d.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_257a5.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_47685.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a64e2.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_44c21.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e7469.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3258d.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_73bf7.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80318.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b5766.tif,65536,4,"[0, 2, 8, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_aff7a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8c8e6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_94a00.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a37ab.tif,65536,5,"[0, 1, 2, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7de97.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_02694.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e504f.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_195f2.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_38b29.tif,65536,4,"[0, 1, 2, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_946e2.tif,65536,3,"[0, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_44f9d.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_862dd.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a5ddb.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3c8a8.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7538c.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8a834.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d6606.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bce51.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_466f0.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_75b7c.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80708.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1e0ac.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b81ee.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9a3b9.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ced82.tif,65536,5,"[0, 1, 4, 5, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_122bc.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3f8a4.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3a305.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d13c0.tif,65536,3,"[0, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8cb55.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ac8df.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_516f8.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f410b.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2f682.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_502c8.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ae507.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_324e6.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_50bea.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1ebeb.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7575d.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4bde6.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7e5b4.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a7d2d.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_72bca.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_63cad.tif,65536,5,"[0, 1, 2, 3, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9300d.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_76703.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_509e3.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dddbd.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2d48c.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_78699.tif,65536,4,"[0, 1, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_edae7.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ca70b.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_81228.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e6bb3.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8a94b.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_70206.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_079de.tif,65536,6,"[0, 1, 2, 3, 5, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_85502.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7e392.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ac94e.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bbb98.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6fdd3.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_53839.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ab45d.tif,65536,5,"[0, 1, 2, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2b5bf.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ccd25.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e17b0.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7646f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7e3be.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_26519.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_20168.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4590f.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_43395.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fefa0.tif,65536,6,"[0, 1, 2, 3, 4, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d987c.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2cfd4.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_29a23.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b27b5.tif,65536,4,"[0, 1, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ff339.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d4dcf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_de05e.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_99d3c.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_87857.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bb79d.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9d421.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3f90d.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6aa48.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f001c.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6345c.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_411c6.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_01b8e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5cbb8.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1cf43.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b99ca.tif,65536,4,"[0, 2, 9, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b516c.tif,65536,5,"[0, 1, 2, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_64fe6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2afec.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_964ef.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_421fa.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1e507.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b00d6.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_abbd9.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_17a8a.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2ec18.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ffe8c.tif,65536,3,"[0, 4, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3f492.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bd726.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_68700.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_45f02.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e6f8f.tif,65536,3,"[0, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0e2b9.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_be1ae.tif,65536,2,"[0, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_74f36.tif,65536,3,"[0, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a419f.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_79c1d.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_be8e2.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e51df.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1ab68.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2c5fe.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e0063.tif,65536,3,"[0, 8, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0cfca.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c6d1f.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4d400.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_38b06.tif,65536,2,"[0, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_aea53.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e27f7.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4ab59.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b7d5c.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_98949.tif,65536,6,"[0, 1, 2, 3, 6, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f28f8.tif,65536,4,"[0, 1, 3, 14]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_26725.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c94f1.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_485ab.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_76c43.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a3ed2.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cb0e7.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2c869.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4b5f6.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9a7a6.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_81997.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_50cbf.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_589bf.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7145a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_90681.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b6e7b.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9f786.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_27604.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a3563.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dc19d.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7aff7.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e4fcb.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0992e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_03bcc.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_83398.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3f04f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_65812.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_00720.tif,65536,5,"[0, 1, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8789a.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_925d3.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e64d8.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_558ac.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c6caf.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_082ee.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7fecf.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_70f9f.tif,65536,5,"[0, 1, 2, 4, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_29761.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_23e86.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c7ee6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c404e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4b31d.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9c0d8.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ca464.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f74f8.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b0723.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7ee61.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d3eac.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1d696.tif,65536,3,"[0, 1, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0f292.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fa778.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_33e3e.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_68b4c.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d2401.tif,65536,5,"[0, 1, 4, 6, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8d9f2.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ca8f9.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7a5bc.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_15404.tif,65536,7,"[0, 1, 2, 3, 4, 5, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ba2fa.tif,65536,2,"[0, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_543f5.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_815fb.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_58bdd.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0ecf8.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_76612.tif,65536,7,"[0, 1, 2, 4, 8, 13, 14]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_04eac.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1fc67.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_99600.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_594de.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ba00d.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_943d3.tif,65536,5,"[0, 4, 9, 15, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6cef2.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a1d3d.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_aecd4.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_72a8f.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0b194.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ad7da.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2b5d5.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f8a2a.tif,65536,4,"[0, 4, 9, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e7435.tif,65536,3,"[0, 1, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a9028.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3d4d0.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3d3cd.tif,65536,2,"[0, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3d355.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_13ecf.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dda9d.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fb8c4.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f1622.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b76a0.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e0d5e.tif,65536,3,"[0, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_26742.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d4a9c.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2317b.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a1ab4.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_153c8.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_65f0f.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a1fdd.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_922de.tif,65536,5,"[0, 1, 2, 6, 14]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d2ed0.tif,65536,3,"[0, 1, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c82d0.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c120e.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a0597.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_af25b.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_899cf.tif,65536,4,"[0, 1, 2, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ea1db.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_98f1d.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3770a.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e84a7.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c2a6e.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_85fa8.tif,65536,3,"[0, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f4d4e.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cf609.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6c81d.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0a729.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ceac6.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7e527.tif,65536,4,"[0, 1, 6, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dc0cf.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_232fc.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2a604.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2f1a8.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_35cb6.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_586a4.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4a13e.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a98e0.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f2eb7.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8686b.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_66760.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_849f6.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8fcb8.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9a85e.tif,65536,5,"[0, 1, 2, 4, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_04867.tif,65536,7,"[0, 1, 2, 3, 4, 5, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_90551.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_001c1.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2acd2.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_180cf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ef6ac.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_36427.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_84e6e.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5facc.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e9fa0.tif,65536,2,"[0, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_03517.tif,65536,4,"[0, 1, 2, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c623b.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_17e25.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_578ff.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a40a9.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e125f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_35e45.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_60bd5.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b01f9.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d6b27.tif,65536,6,"[0, 1, 2, 3, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e5b6a.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bb5e3.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_393fe.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_44d2c.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9cf36.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_713c3.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f3792.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cb914.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c19b5.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_91b2b.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_29881.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0023c.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d1283.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a2faf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_927cf.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c176b.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c7ac7.tif,65536,5,"[0, 1, 2, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_64200.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_904ea.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0cfd7.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_370c9.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cf193.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_eb3ab.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_66e24.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_afec9.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2f15b.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bd9a6.tif,65536,4,"[0, 2, 4, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_87e27.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fe050.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_182c3.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c53f3.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1203e.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6dc18.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_23bbc.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_82d73.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c7bdc.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c35b8.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_38396.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9d52e.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cec8e.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4e6d5.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_67a64.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7dd5e.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a7ceb.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9668f.tif,65536,4,"[0, 4, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5ffd2.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_11923.tif,65536,3,"[0, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_de780.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0644d.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5c120.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ec8ae.tif,65536,3,"[0, 1, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5c6b1.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_23a34.tif,65536,5,"[0, 2, 4, 8, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cbe73.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1bfad.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_06d05.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cb0c7.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7a829.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bb24e.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bdfad.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_96b00.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7a1b6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_34624.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80daf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ffdbf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_62338.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1d732.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8b744.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_75fe8.tif,65536,2,"[0, 14]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_46e9e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fa421.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_135e9.tif,65536,4,"[0, 4, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0aa46.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3c60d.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_16f17.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ffa37.tif,65536,5,"[0, 1, 2, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c3cd0.tif,65536,5,"[0, 2, 3, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cee90.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_289b9.tif,65536,2,"[0, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_820e6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_52984.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d754d.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_10d6f.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ee343.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_545fb.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_28f66.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a96fa.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_586a2.tif,65536,3,"[0, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d2823.tif,65536,4,"[0, 4, 9, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0936f.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e0eed.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4e421.tif,65536,2,"[0, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d1ca3.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cb899.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_56672.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a76d8.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_33767.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1b584.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_655d6.tif,65536,4,"[0, 2, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a0d77.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ef853.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a2596.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3ecbc.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7b71b.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_65723.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b8afb.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_008f2.tif,65536,4,"[0, 4, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ed711.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5c916.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1864e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0146f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7ef12.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_df50a.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0b1c5.tif,65536,3,"[0, 1, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a28fe.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3481c.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0757c.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0ce86.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7266a.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_43df5.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9783e.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_19944.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6c5bf.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80c07.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_44c4c.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6e1d5.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f8a22.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0e8f8.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_707fb.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_99fcf.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8c459.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2f797.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ec48b.tif,65536,3,"[0, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1ed97.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6e3d6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f09e3.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f4bc3.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bb902.tif,65536,6,"[0, 1, 2, 3, 4, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_222b0.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80f76.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_33d57.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e6bd2.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c65b6.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_70b20.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0a664.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bb0c0.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_63409.tif,65536,3,"[0, 1, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8d083.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2d221.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_83e51.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b1f68.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2950f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5580c.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3a8ef.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_60f3c.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c3b8a.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_103c1.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_07d47.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2d0ef.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e02e8.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f6799.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0e9b0.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_98d1c.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5a45a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_73d63.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b26a9.tif,65536,4,"[0, 1, 2, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0c47a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2bca4.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a7aeb.tif,65536,6,"[0, 1, 2, 4, 8, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b1377.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6b923.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2bc73.tif,65536,4,"[0, 1, 2, 14]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2991b.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_516a0.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c23d9.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_22f09.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3acfc.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ead3b.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b3545.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b8c31.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_167fc.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_110b2.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e0965.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b2de1.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d111c.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_47bca.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2b11e.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_69a91.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dd24f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_02f8a.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_08448.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dcc46.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5598e.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_32930.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bcc17.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b19a6.tif,65536,5,"[0, 1, 2, 4, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_28015.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5c339.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8e74e.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1e350.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dda71.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_07237.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fb1d1.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a7019.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_29109.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8cd0a.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80cdc.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_90a19.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1c08c.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0e156.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e5b5f.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_61ad4.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0c2c2.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1b402.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_142c9.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_12da9.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a16a8.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d1706.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_04e52.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cdfb5.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c9a6e.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_39a62.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_30f20.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_87f98.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4fc62.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6c1ac.tif,65536,5,"[0, 1, 2, 4, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d370e.tif,65536,5,"[0, 1, 2, 4, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0276d.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bf37c.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7fba1.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6f2d7.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_15785.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_499be.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2c032.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9c09a.tif,65536,4,"[0, 1, 2, 14]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a1b28.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bb3f2.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_47996.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_79878.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9324a.tif,65536,2,"[0, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f67ce.tif,65536,2,"[0, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ebaf5.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9f1f1.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_98306.tif,65536,4,"[0, 1, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_11b17.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_14664.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bf4fd.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d6f16.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f0696.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_644ec.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5649b.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b8ae7.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b9e60.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_63eda.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6ec40.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d19db.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_76a39.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bc3c4.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ba550.tif,65536,2,"[0, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cf76d.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_83d17.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_faa27.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_84de1.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_43f3e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b57e6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_92039.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d0f88.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_83aa4.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ec3d8.tif,65536,6,"[0, 1, 2, 3, 14, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fe8c7.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7f6dc.tif,65536,3,"[0, 4, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_16dd2.tif,65536,5,"[0, 1, 2, 4, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7707a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_797fa.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d3c5a.tif,65536,5,"[0, 1, 2, 8, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_618f9.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5d326.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f2f02.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_21999.tif,65536,3,"[0, 4, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_711c9.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_47cf9.tif,65536,5,"[0, 1, 2, 3, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_09768.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0b41f.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fc010.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7478e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_61c22.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9fe8a.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_238e8.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c1da3.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ff961.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3d983.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0c691.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_72251.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bf41f.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_125a5.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8c0cc.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b37c6.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fbe98.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7a99e.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_92a23.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_57ee6.tif,65536,3,"[0, 1, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7d633.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_888cd.tif,65536,2,"[0, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_13cab.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fc4f7.tif,65536,3,"[0, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_39ea6.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_63fcf.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9c7d2.tif,65536,5,"[0, 1, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4999f.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a1bff.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6199c.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_00c23.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c1a00.tif,65536,2,"[0, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_18b22.tif,65536,5,"[0, 1, 2, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1b77e.tif,65536,5,"[0, 1, 2, 4, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d3089.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1dd2e.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_931ee.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b0c8b.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0e409.tif,65536,5,"[0, 1, 2, 3, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_35917.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_219c9.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2e09a.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_da5fe.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_18ac3.tif,65536,4,"[0, 1, 8, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c3d49.tif,65536,2,"[0, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5f91f.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d4889.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2d821.tif,65536,3,"[0, 15, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_45770.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_728c9.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_84a94.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_42989.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f75f0.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80c25.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_128f8.tif,65536,5,"[0, 2, 4, 9, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_87d6d.tif,65536,6,"[0, 1, 2, 3, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e3a82.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2be8f.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a846e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c7c62.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_eb7bf.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_caba7.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8a293.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_23daa.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_72f17.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7a40b.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_711a4.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6d753.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_260fb.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_88bda.tif,65536,5,"[0, 1, 2, 4, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_86e43.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_84cba.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_92571.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b4167.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_49bc5.tif,65536,4,"[0, 1, 2, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_397d2.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_51cb0.tif,65536,4,"[0, 1, 5, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f069d.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ba385.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_440bb.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5e37a.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_995be.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ac486.tif,65536,4,"[0, 1, 2, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_98666.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c70cb.tif,65536,3,"[0, 1, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_17fc9.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7ee90.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cfdb4.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8958d.tif,65536,4,"[0, 1, 2, 5]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_14489.tif,65536,2,"[0, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_55d4c.tif,65536,3,"[0, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_32c84.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_aa911.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_73ceb.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d4e7c.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e1a50.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b2a94.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7eb3a.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_48d0d.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_19193.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_03875.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_91898.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_37911.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d1f31.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_54eab.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f4d66.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e77b9.tif,65536,3,"[0, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dd5ef.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_36e33.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5c658.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0a1d5.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_02160.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0d0b9.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3913c.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_61438.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3d6fa.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d5941.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e19da.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_98bd0.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_18dd0.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1d088.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2c156.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_13e72.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_15a16.tif,65536,3,"[0, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3732a.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e93b9.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f9e47.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_20f2f.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dd867.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_eaec7.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3c15d.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ea9ec.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b8038.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b9454.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c8c24.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_63d9f.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f6b64.tif,65536,5,"[0, 2, 4, 9, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_15b7b.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e6c7f.tif,65536,5,"[0, 1, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_51c8a.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a89e6.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8de4d.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6a238.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d42cf.tif,65536,3,"[0, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3246c.tif,65536,5,"[0, 4, 5, 8, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_782dc.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ffe05.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80b9f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e2cf7.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a3d12.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_d2a07.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2095e.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f87d2.tif,65536,5,"[0, 1, 2, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cf474.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6fb0c.tif,65536,3,"[0, 1, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_134e4.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_78eaa.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0932c.tif,65536,3,"[0, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_95a88.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5c206.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e2334.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_75985.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6c46f.tif,65536,3,"[0, 1, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9d9bc.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7a7e9.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_51ad6.tif,65536,2,"[0, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_821fa.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_87044.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4a400.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_535b8.tif,65536,4,"[0, 1, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8aa05.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_38c95.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6063b.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_25432.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_48a0f.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fcf2b.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_17d1f.tif,65536,8,"[0, 1, 2, 3, 4, 5, 6, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_342a6.tif,65536,5,"[0, 1, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_219ff.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b25ac.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5f949.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5d810.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b2eed.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ee272.tif,65536,5,"[0, 1, 2, 4, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0b89a.tif,65536,3,"[0, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_40645.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b2758.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_68f0e.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5c4fa.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ff3e0.tif,65536,3,"[0, 2, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dcfc2.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_32e31.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5a203.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1991a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_07ea2.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bf920.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2f048.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_374f8.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_44d65.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5ae3a.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_73e8a.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b3d00.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1c964.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_114ef.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_88000.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7649f.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c3654.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5316d.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f6655.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0e6c4.tif,65536,2,"[0, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b7609.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8fb9f.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8f572.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ff450.tif,65536,3,"[0, 1, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_05a7c.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_124a5.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_5a014.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_90471.tif,65536,5,"[0, 1, 2, 13, 14]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a8770.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_98818.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_85a6a.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b3916.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bd26a.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bc252.tif,65536,3,"[0, 1, 16]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4b6b1.tif,65536,3,"[0, 3, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_dfd72.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2db21.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b2361.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4751e.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a7c76.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_af7a5.tif,65536,4,"[0, 2, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_048eb.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8ac1d.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_fd482.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3c5d3.tif,65536,2,"[0, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cad07.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_818fd.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c3052.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e4963.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_638b4.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1d6e9.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_26c69.tif,65536,3,"[0, 1, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_805e9.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a7a76.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c0b93.tif,65536,3,"[0, 1, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_78508.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2f1fb.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1a793.tif,65536,3,"[0, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7f0c5.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_41c19.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_91c1d.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_27ed8.tif,65536,4,"[0, 2, 4, 15]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0f7ae.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_69a3d.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4814b.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8134b.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f8256.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4fda6.tif,65536,6,"[0, 1, 2, 3, 4, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cbce5.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_92cbb.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7223e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_68d16.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4a239.tif,65536,3,"[0, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6fff5.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a0bed.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_8b528.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_7d533.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_89ffb.tif,65536,5,"[0, 1, 4, 14, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bb9bf.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_aa355.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_24a91.tif,65536,2,"[0, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_09520.tif,65536,4,"[0, 1, 2, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_005fe.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_67ef8.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_76c70.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_bbb80.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_6d2be.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a322e.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ec37f.tif,65536,2,"[0, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9968d.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_89d15.tif,65536,5,"[0, 1, 2, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_db2b7.tif,65536,4,"[0, 1, 2, 13]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_80d30.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_b1290.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_e5505.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_2d6ad.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_1afc9.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_cb0f5.tif,65536,5,"[0, 2, 4, 9, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c670a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_78d12.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_26be3.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0724d.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_66469.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_c5959.tif,65536,3,"[0, 2, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_27435.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_312bb.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_a8607.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_df5a9.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_0afb8.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_ef79d.tif,65536,4,"[0, 1, 2, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4463a.tif,65536,4,"[0, 1, 2, 3]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3ee29.tif,65536,3,"[0, 4, 9]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_77ee0.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_882f6.tif,65536,3,"[0, 1, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_9ce1a.tif,65536,2,"[0, 1]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_53bb3.tif,65536,4,"[0, 1, 2, 8]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_676e8.tif,65536,2,"[0, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f449d.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3e35b.tif,65536,3,"[0, 4, 36]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_3b407.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_f7fbd.tif,65536,4,"[0, 1, 3, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_4b12e.tif,65536,5,"[0, 1, 2, 3, 6]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_738c6.tif,65536,3,"[0, 1, 4]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_69fc2.tif,65536,2,"[0, 2]",0,0,65536,100.0
+ref_agrifieldnet_competition_v1_labels_train_328e6.tif,65536,3,"[0, 1, 2]",0,0,65536,100.0

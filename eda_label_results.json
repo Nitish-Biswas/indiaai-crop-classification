@@ -1,0 +1,87 @@
+{
+  "file_counts": {
+    "train_label_files": 1165,
+    "train_field_id_files": 1165,
+    "test_field_id_files": 707
+  },
+  "crop_distribution": {
+    "total_crop_pixels": 65536000,
+    "unique_crop_types": 14,
+    "crop_pixel_counts": {
+      "0": 65374612,
+      "1": 65539,
+      "9": 7528,
+      "2": 39853,
+      "4": 30896,
+      "8": 2363,
+      "5": 445,
+      "13": 3301,
+      "36": 2829,
+      "6": 4633,
+      "3": 2415,
+      "15": 746,
+      "16": 192,
+      "14": 648
+    },
+    "top_10_crops": [
+      [
+        0,
+        65374612
+      ],
+      [
+        1,
+        65539
+      ],
+      [
+        2,
+        39853
+      ],
+      [
+        4,
+        30896
+      ],
+      [
+        9,
+        7528
+      ],
+      [
+        6,
+        4633
+      ],
+      [
+        13,
+        3301
+      ],
+      [
+        36,
+        2829
+      ],
+      [
+        3,
+        2415
+      ],
+      [
+        8,
+        2363
+      ]
+    ]
+  },
+  "label_statistics": {
+    "avg_crop_types_per_file": 2.806,
+    "avg_coverage_percentage": 100.0,
+    "high_diversity_files": 15,
+    "total_files_analyzed": 1000
+  },
+  "field_statistics": {
+    "avg_fields_per_image": 5.064,
+    "avg_field_size_pixels": 36.687820498631815,
+    "min_field_size_pixels": 1,
+    "max_field_size_pixels": 575,
+    "avg_field_size_hectares": 0.3668782049863182,
+    "min_field_size_hectares": 0.01,
+    "max_field_size_hectares": 5.75
+  },
+  "regional_distribution": {
+    "Northern_India": 1165
+  }
+}
